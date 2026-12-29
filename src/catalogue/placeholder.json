@@ -1,0 +1,1180 @@
+{
+  "_note": "Temporary catalogue for the design prototype. Names, prices, fabrics, sizes and stock are placeholders. Replace with data from the commerce platform.",
+  "currency": "INR",
+  "categories": [
+    {
+      "id": "dresses",
+      "name": "Dresses"
+    },
+    {
+      "id": "kaftans",
+      "name": "Kaftans"
+    },
+    {
+      "id": "separates",
+      "name": "Separates"
+    },
+    {
+      "id": "swimwear",
+      "name": "Swimwear"
+    },
+    {
+      "id": "evening",
+      "name": "Evening"
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Horizon Halter Dress",
+      "price": 48500,
+      "category": "dresses",
+      "image": "p1",
+      "gallery": [
+        "ed-bw",
+        "ed-hat"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Printed silk satin",
+      "colour": "Horizon stripe",
+      "fit": "Relaxed through the body. Ties at the neck, so the fit adjusts.",
+      "description": "A long halter cut to move. The horizon print runs the full length, so it reads as one line from neck to hem."
+    },
+    {
+      "id": "p2",
+      "name": "Palma Jumpsuit",
+      "price": 42000,
+      "category": "separates",
+      "image": "p2",
+      "gallery": [
+        "ed-trio",
+        "ed-beach"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [
+        "XS"
+      ],
+      "fabric": "Printed crepe",
+      "colour": "Palma red on ivory",
+      "fit": "Wide leg, open back. True to size.",
+      "description": "Our palm print at its largest scale, on a jumpsuit that takes you from the beach to a long lunch."
+    },
+    {
+      "id": "p3",
+      "name": "Umber Wrap Gown",
+      "price": 56000,
+      "category": "evening",
+      "image": "p3",
+      "gallery": [
+        "ed-stairs",
+        "print-detail"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Silk twill",
+      "colour": "Umber and sand",
+      "fit": "Wrap front, ties at the waist. Choose your usual size.",
+      "description": "A wrap gown in a surreal stripe. Simple to put on, strong in a room."
+    },
+    {
+      "id": "p4",
+      "name": "Coral Fan Halter",
+      "price": 39500,
+      "category": "dresses",
+      "image": "p4",
+      "gallery": [
+        "ed-hat",
+        "house2"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Printed silk georgette",
+      "colour": "Coral fan",
+      "fit": "Fluid, falls straight from the halter.",
+      "description": "The scallop fan from our print archive, drawn large and cut into an easy halter."
+    },
+    {
+      "id": "p5",
+      "name": "Ombra Slit Gown",
+      "price": 52000,
+      "category": "evening",
+      "image": "p5",
+      "gallery": [
+        "ed-beach",
+        "ed-sunset"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "fabric": "Silk satin",
+      "colour": "Ombra stripe",
+      "fit": "Close at the waist, high side slit.",
+      "description": "A bias gown in a black and ivory stripe. Made in a very small quantity."
+    },
+    {
+      "id": "p6",
+      "name": "Veridian Halter Gown",
+      "price": 54000,
+      "category": "evening",
+      "image": "p6",
+      "gallery": [
+        "print-detail",
+        "ed-bw"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Silk satin with hand placed print",
+      "colour": "Umber and veridian",
+      "fit": "Gathered halter, long front split.",
+      "description": "One strong flash of green against umber, placed by hand so no two sit quite the same."
+    },
+    {
+      "id": "p7",
+      "name": "Deco Column Dress",
+      "price": 46000,
+      "category": "dresses",
+      "image": "p7",
+      "gallery": [
+        "house2",
+        "ed-trio"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [
+        "L"
+      ],
+      "fabric": "Silk crepe",
+      "colour": "Ochre, plum and ivory",
+      "fit": "Column cut, skims the body.",
+      "description": "Art Deco shapes blocked into a narrow column. Selective, considered, nothing extra."
+    },
+    {
+      "id": "c1",
+      "name": "Riviera Stripe Dress",
+      "price": 38500,
+      "category": "dresses",
+      "image": "cat-dresses",
+      "gallery": [
+        "ed-sunset",
+        "ed-stairs"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Stretch knit",
+      "colour": "Riviera stripe",
+      "fit": "Fitted, ring detail at the bust.",
+      "description": "A strapless column in a warm stripe, with a single carved ring at the centre."
+    },
+    {
+      "id": "c2",
+      "name": "Saffron Ikat Kaftan",
+      "price": 44000,
+      "category": "kaftans",
+      "image": "cat-kaftans",
+      "gallery": [
+        "ed-bw",
+        "ed-hat"
+      ],
+      "sizes": [
+        "S/M",
+        "L/XL"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Printed silk crepe",
+      "colour": "Saffron",
+      "fit": "Generous, cuffed sleeves. Two sizes.",
+      "description": "An easy kaftan with embroidered cuffs. Worn loose or belted."
+    },
+    {
+      "id": "c7",
+      "name": "Sunset Silk Kaftan",
+      "price": 47000,
+      "category": "kaftans",
+      "image": "print-b",
+      "gallery": [
+        "ed-trio",
+        "ed-beach"
+      ],
+      "sizes": [
+        "S/M",
+        "L/XL"
+      ],
+      "soldOutSizes": [
+        "L/XL"
+      ],
+      "fabric": "Silk habotai",
+      "colour": "Sunset wash",
+      "fit": "Floor length, open sides.",
+      "description": "A painterly wash of blue, orange and white. As light as it looks."
+    },
+    {
+      "id": "c3",
+      "name": "Sunburst Pleat Set",
+      "price": 49500,
+      "category": "separates",
+      "image": "cat-separates",
+      "gallery": [
+        "ed-stairs",
+        "print-detail"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "fabric": "Pleated printed satin",
+      "colour": "Sunburst green",
+      "fit": "Swing top, wide pleated trouser.",
+      "description": "A two piece in fine pleats, printed after pleating so the colour breaks across every fold."
+    },
+    {
+      "id": "c4",
+      "name": "Deco Stripe Swimsuit",
+      "price": 18500,
+      "category": "swimwear",
+      "image": "cat-swim",
+      "gallery": [
+        "ed-hat",
+        "house2"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Recycled swim lycra",
+      "colour": "Black and ivory",
+      "fit": "Strapless, tie at the neck.",
+      "description": "A graphic one piece with a matching neck tie."
+    },
+    {
+      "id": "c5",
+      "name": "Flamme Column Gown",
+      "price": 51000,
+      "category": "evening",
+      "image": "cat-evening",
+      "gallery": [
+        "ed-beach",
+        "ed-sunset"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Silk jersey",
+      "colour": "Flamme red",
+      "fit": "Strapless column, skims the body.",
+      "description": "A red column with our flame print rising from the hem."
+    },
+    {
+      "id": "c8",
+      "name": "Scarf Halter Dress",
+      "price": 41000,
+      "category": "dresses",
+      "image": "print",
+      "gallery": [
+        "print-detail",
+        "ed-bw"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Silk satin",
+      "colour": "Rose fan",
+      "fit": "Twisted scarf neck, easy body.",
+      "description": "A short halter with a twisted scarf at the neck, cut from our rose fan print."
+    },
+    {
+      "id": "c6",
+      "name": "Woven Market Tote",
+      "price": 14500,
+      "category": "accessories",
+      "image": "cat-acc",
+      "gallery": [
+        "house2",
+        "ed-trio"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Hand woven raffia",
+      "colour": "Natural",
+      "fit": "Large. Fits a towel, a book and a kaftan.",
+      "description": "A soft raffia tote, woven by hand."
+    },
+    {
+      "id": "a1",
+      "name": "Shell Earrings",
+      "price": 9500,
+      "category": "accessories",
+      "image": "acc-earrings",
+      "gallery": [
+        "ed-sunset",
+        "ed-stairs"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Gold plated brass",
+      "colour": "Gold",
+      "fit": "Lightweight, post back.",
+      "description": "Hammered shell drops, made to catch the light."
+    },
+    {
+      "id": "a2",
+      "name": "Wave Cuff",
+      "price": 12500,
+      "category": "accessories",
+      "image": "acc-cuff",
+      "gallery": [
+        "ed-bw",
+        "ed-hat"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "soldOutSizes": [
+        "One size"
+      ],
+      "fabric": "Gold plated brass",
+      "colour": "Gold",
+      "fit": "Open cuff, adjusts to the wrist.",
+      "description": "A wide cuff with a hand formed wave."
+    },
+    {
+      "id": "a3",
+      "name": "Sand Strap Sandal",
+      "price": 16500,
+      "category": "accessories",
+      "image": "acc-heels",
+      "gallery": [
+        "ed-trio",
+        "ed-beach"
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "soldOutSizes": [
+        "36"
+      ],
+      "fabric": "Nappa leather",
+      "colour": "Sand",
+      "fit": "Low heel. True to size.",
+      "description": "A barely there sandal in sand leather."
+    },
+    {
+      "id": "a4",
+      "name": "Shoreline Stole",
+      "price": 11000,
+      "category": "accessories",
+      "image": "acc-scarf",
+      "gallery": [
+        "ed-stairs",
+        "print-detail"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Linen and cotton",
+      "colour": "Shore stripe",
+      "fit": "Generous, fringed ends.",
+      "description": "A light stole for the evening breeze."
+    },
+    {
+      "id": "L1",
+      "name": "Ivory Satin Slip",
+      "price": 36500,
+      "category": "dresses",
+      "image": "lk-01",
+      "gallery": [
+        "ed-stairs",
+        "print-detail"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Silk satin",
+      "colour": "Ivory",
+      "fit": "Bias cut, fine straps. Skims the body.",
+      "description": "A bias slip in ivory satin, cut to move with you over rock and sand."
+    },
+    {
+      "id": "L2",
+      "name": "Asymmetric Ivory Gown",
+      "price": 52000,
+      "category": "evening",
+      "image": "lk-02",
+      "gallery": [
+        "ed-hat",
+        "house2"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "fabric": "Silk crepe",
+      "colour": "Ivory",
+      "fit": "One shoulder, high side slit.",
+      "description": "One shoulder, one long line. Made in a very small number."
+    },
+    {
+      "id": "L3",
+      "name": "Black Linen Halter Dress",
+      "price": 41500,
+      "category": "dresses",
+      "image": "lk-03",
+      "gallery": [
+        "ed-beach",
+        "ed-sunset"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Washed linen",
+      "colour": "Black",
+      "fit": "Halter neck, full midi skirt.",
+      "description": "A black halter in washed linen with a skirt that catches the wind."
+    },
+    {
+      "id": "L4",
+      "name": "Shadow Wrap Dress",
+      "price": 44000,
+      "category": "dresses",
+      "image": "lk-04",
+      "gallery": [
+        "print-detail",
+        "ed-bw"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [
+        "XS"
+      ],
+      "fabric": "Silk crepe de chine",
+      "colour": "Ink",
+      "fit": "Wrap front, long sleeve, deep slit.",
+      "description": "A long sleeve wrap that ties at the waist. Easy by day, sharp at night."
+    },
+    {
+      "id": "L5",
+      "name": "Night Satin Suit",
+      "price": 58000,
+      "category": "separates",
+      "image": "lk-05",
+      "gallery": [
+        "house2",
+        "ed-trio"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Duchess satin",
+      "colour": "Night",
+      "fit": "Relaxed jacket, wide trouser.",
+      "description": "A soft tailored suit in deep satin, worn open."
+    },
+    {
+      "id": "L6",
+      "name": "Twist Halter Top",
+      "price": 22500,
+      "category": "separates",
+      "image": "lk-06",
+      "gallery": [
+        "ed-sunset",
+        "ed-stairs"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Silk jersey",
+      "colour": "Black",
+      "fit": "Twisted halter, open back.",
+      "description": "A twisted halter top that pairs with everything in the collection."
+    },
+    {
+      "id": "L7",
+      "name": "Shore Slip Dress",
+      "price": 34000,
+      "category": "dresses",
+      "image": "lk-07",
+      "gallery": [
+        "ed-bw",
+        "ed-hat"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Silk satin",
+      "colour": "Black",
+      "fit": "Fine straps, short hem.",
+      "description": "A short black slip for warm evenings."
+    },
+    {
+      "id": "L8",
+      "name": "Cross Back Column",
+      "price": 47500,
+      "category": "evening",
+      "image": "lk-08",
+      "gallery": [
+        "ed-trio",
+        "ed-beach"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Silk crepe",
+      "colour": "Black",
+      "fit": "Close column, crossed straps at the back.",
+      "description": "A column dress with nothing at the back but two fine straps."
+    },
+    {
+      "id": "L9",
+      "name": "Open Back Ivory Dress",
+      "price": 39000,
+      "category": "dresses",
+      "image": "lk-09",
+      "gallery": [
+        "ed-stairs",
+        "print-detail"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [
+        "L"
+      ],
+      "fabric": "Stretch crepe",
+      "colour": "Ivory",
+      "fit": "Fitted, open back.",
+      "description": "A clean ivory dress with a deep open back."
+    },
+    {
+      "id": "L10",
+      "name": "Sculpted Bustier Gown",
+      "price": 61000,
+      "category": "evening",
+      "image": "lk-10",
+      "gallery": [
+        "ed-hat",
+        "house2"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "fabric": "Silk faille",
+      "colour": "Black",
+      "fit": "Structured bodice, fluid skirt.",
+      "description": "A sculpted bustier that melts into a long skirt. Made in a very small number."
+    },
+    {
+      "id": "L11",
+      "name": "Sequin Column Skirt",
+      "price": 29500,
+      "category": "separates",
+      "image": "lk-11",
+      "gallery": [
+        "ed-beach",
+        "ed-sunset"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Hand applied sequin on tulle",
+      "colour": "Jet",
+      "fit": "High waist, floor length.",
+      "description": "A long sequin skirt, embellished only where it catches the light."
+    },
+    {
+      "id": "E1",
+      "name": "Shadow Stripe Blazer",
+      "price": 46000,
+      "category": "separates",
+      "image": "lk-e1",
+      "gallery": [
+        "print-detail",
+        "ed-bw"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Woven stripe silk",
+      "colour": "Charcoal stripe",
+      "fit": "Long, relaxed, belted.",
+      "description": "A long, belted blazer in a woven stripe. Worn as a coat."
+    },
+    {
+      "id": "E2",
+      "name": "Stair Stripe Long Coat",
+      "price": 54000,
+      "category": "separates",
+      "image": "lk-e2",
+      "gallery": [
+        "house2",
+        "ed-trio"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Silk and linen",
+      "colour": "Sand stripe",
+      "fit": "Open front, floor sweeping.",
+      "description": "A light long coat in a sand stripe over ivory."
+    },
+    {
+      "id": "E3",
+      "name": "Patchwork Oversized Blazer",
+      "price": 49000,
+      "category": "separates",
+      "image": "lk-e3",
+      "gallery": [
+        "ed-sunset",
+        "ed-stairs"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "soldOutSizes": [],
+      "fabric": "Printed silk with appliqué",
+      "colour": "Print archive",
+      "fit": "Oversized, dropped shoulder.",
+      "description": "An oversized blazer made from our own prints, pieced together by hand."
+    }
+  ],
+  "signaturePieces": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7"
+  ],
+  "looks": [
+    {
+      "number": 1,
+      "name": "Ivory satin slip",
+      "image": "lk-01",
+      "pieces": [
+        "L1",
+        "a1"
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Asymmetric ivory gown",
+      "image": "lk-02",
+      "pieces": [
+        "L2",
+        "a4"
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Black linen halter",
+      "image": "lk-03",
+      "pieces": [
+        "L3",
+        "a3"
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Shadow wrap dress",
+      "image": "lk-04",
+      "pieces": [
+        "L4",
+        "a2"
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Night satin suit",
+      "image": "lk-05",
+      "pieces": [
+        "L5"
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Twist halter",
+      "image": "lk-06",
+      "pieces": [
+        "L6",
+        "L11"
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Shore slip",
+      "image": "lk-07",
+      "pieces": [
+        "L7"
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Cross back column",
+      "image": "lk-08",
+      "pieces": [
+        "L8",
+        "a1"
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Open back ivory",
+      "image": "lk-09",
+      "pieces": [
+        "L9"
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Sculpted bustier gown",
+      "image": "lk-10",
+      "pieces": [
+        "L10"
+      ]
+    },
+    {
+      "number": 11,
+      "name": "Sequin column",
+      "image": "lk-11",
+      "pieces": [
+        "L11",
+        "L6"
+      ]
+    },
+    {
+      "number": 12,
+      "name": "Windswept ivory",
+      "image": "st-wedding",
+      "pieces": [
+        "L9",
+        "a4"
+      ]
+    },
+    {
+      "number": 13,
+      "name": "Black evening column",
+      "image": "st-evening",
+      "pieces": [
+        "L8"
+      ]
+    },
+    {
+      "number": 14,
+      "name": "Straw hat by the shore",
+      "image": "st-escape",
+      "pieces": [
+        "c6",
+        "L3"
+      ]
+    },
+    {
+      "number": 15,
+      "name": "Wave print column",
+      "image": "ed-bw",
+      "pieces": [
+        "p3"
+      ]
+    },
+    {
+      "number": 16,
+      "name": "The Deco trio",
+      "image": "ed-trio",
+      "pieces": [
+        "p7"
+      ]
+    },
+    {
+      "number": 17,
+      "name": "Painted flower dress",
+      "image": "house2",
+      "pieces": [
+        "L1"
+      ]
+    },
+    {
+      "number": 18,
+      "name": "At the shoreline",
+      "image": "hero",
+      "pieces": [
+        "L2"
+      ]
+    },
+    {
+      "number": 19,
+      "name": "Umber wrap",
+      "image": "p3",
+      "pieces": [
+        "p3",
+        "a1"
+      ]
+    },
+    {
+      "number": 20,
+      "name": "Ombra slit",
+      "image": "p5",
+      "pieces": [
+        "p5"
+      ]
+    },
+    {
+      "number": 21,
+      "name": "Veridian halter",
+      "image": "p6",
+      "pieces": [
+        "p6",
+        "a2"
+      ]
+    },
+    {
+      "number": 22,
+      "name": "Deco column",
+      "image": "p7",
+      "pieces": [
+        "p7"
+      ]
+    },
+    {
+      "number": 23,
+      "name": "Riviera stripe",
+      "image": "cat-dresses",
+      "pieces": [
+        "c1",
+        "a4"
+      ]
+    },
+    {
+      "number": 24,
+      "name": "Flamme column",
+      "image": "cat-evening",
+      "pieces": [
+        "c5",
+        "a3"
+      ]
+    }
+  ],
+  "lookbookEdit": [
+    {
+      "label": "Blazer",
+      "product": "E1"
+    },
+    {
+      "label": "Long Coat",
+      "product": "E2"
+    },
+    {
+      "label": "Oversized Blazer",
+      "product": "E3"
+    }
+  ],
+  "stylist": [
+    {
+      "match": "wedd|shaadi|sangeet|mehendi|ceremony|reception|bride",
+      "reply": "For a wedding, start with colour that holds its own in every photograph. The Coral Fan Halter for the ceremony, the Umber Wrap Gown once the lights come on, and the Palma Jumpsuit for the dancing.",
+      "picks": [
+        {
+          "product": "p4",
+          "reason": "The ceremony"
+        },
+        {
+          "product": "p3",
+          "reason": "After dark"
+        },
+        {
+          "product": "p2",
+          "reason": "The dancing"
+        }
+      ]
+    },
+    {
+      "match": "parent|in.?law|family|lunch",
+      "reply": "Dinner with family asks for ease, not effort. The Saffron Ikat Kaftan is warm and relaxed. The Deco Column if it is somewhere smarter, and the Shell Earrings with either.",
+      "picks": [
+        {
+          "product": "c2",
+          "reason": "Relaxed"
+        },
+        {
+          "product": "p7",
+          "reason": "A little smarter"
+        },
+        {
+          "product": "a1",
+          "reason": "With either"
+        }
+      ]
+    },
+    {
+      "match": "gala|black tie|ball",
+      "reply": "Black tie outdoors wants a long line and a fabric that moves in the breeze. The Flamme Column Gown, the Veridian Halter if you want a flash of colour, and the Shoreline Stole for when the air cools.",
+      "picks": [
+        {
+          "product": "c5",
+          "reason": "The gown"
+        },
+        {
+          "product": "p6",
+          "reason": "The colour"
+        },
+        {
+          "product": "a4",
+          "reason": "After sunset"
+        }
+      ]
+    },
+    {
+      "match": "one print|try|first|start",
+      "reply": "If it is your first YAFFAH print, choose one that does the work for you. The Horizon Halter is our easiest. The Coral Fan if you like softer colour, and the Riviera Stripe for something closer to the body.",
+      "picks": [
+        {
+          "product": "p1",
+          "reason": "The easiest"
+        },
+        {
+          "product": "p4",
+          "reason": "Softer"
+        },
+        {
+          "product": "c1",
+          "reason": "Closer"
+        }
+      ]
+    },
+    {
+      "match": "flight|travel|airport|plane|long haul",
+      "reply": "For a long flight, think in layers that still look right when you land. The Palma Jumpsuit, the Sunset Silk Kaftan over it, and the Woven Market Tote for everything else.",
+      "picks": [
+        {
+          "product": "p2",
+          "reason": "To travel in"
+        },
+        {
+          "product": "c7",
+          "reason": "The layer"
+        },
+        {
+          "product": "c6",
+          "reason": "Carry on"
+        }
+      ]
+    },
+    {
+      "match": "dinner|night|evening|party|cocktail",
+      "reply": "Evening asks for one strong line. The Umber Wrap Gown gives you that on its own. The Veridian Halter if the night is outdoors, and the Deco Column if the invitation says black tie.",
+      "picks": [
+        {
+          "product": "p3",
+          "reason": "The statement"
+        },
+        {
+          "product": "p6",
+          "reason": "Outdoors"
+        },
+        {
+          "product": "p7",
+          "reason": "Black tie"
+        }
+      ]
+    },
+    {
+      "match": ".",
+      "reply": "Build the week around two pieces and a swim. The Palma Jumpsuit takes you from the beach to lunch. The Horizon Halter for the hour when the sun goes amber, and the Deco Stripe Swimsuit underneath everything.",
+      "picks": [
+        {
+          "product": "p2",
+          "reason": "All day"
+        },
+        {
+          "product": "p1",
+          "reason": "Golden hour"
+        },
+        {
+          "product": "c4",
+          "reason": "Underneath"
+        }
+      ]
+    }
+  ],
+  "sizeChart": {
+    "unit": "cm",
+    "columns": [
+      "Size",
+      "UK",
+      "Bust",
+      "Waist",
+      "Hip"
+    ],
+    "rows": [
+      [
+        "XS",
+        "6",
+        "80",
+        "62",
+        "88"
+      ],
+      [
+        "S",
+        "8",
+        "84",
+        "66",
+        "92"
+      ],
+      [
+        "M",
+        "10",
+        "88",
+        "70",
+        "96"
+      ],
+      [
+        "L",
+        "12",
+        "94",
+        "76",
+        "102"
+      ],
+      [
+        "XL",
+        "14",
+        "100",
+        "82",
+        "108"
+      ]
+    ]
+  }
+}
