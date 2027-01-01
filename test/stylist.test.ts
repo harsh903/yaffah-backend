@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { afterEach, beforeEach, test } from 'node:test';
+import { loadConfig } from '../src/config.js';
 import { KEY, model, say, start, use } from './helpers.js';
 
 let app: Awaited<ReturnType<typeof start>>;
@@ -101,4 +102,36 @@ test('the daily limit stops spending', async () => {
   assert.equal((await ask({ q: 'hi' })).status, 200);
   assert.equal((await ask({ q: 'hi' })).status, 503);
   assert.equal(seen.length, 1);
+});
+
+const HAIKU = { LLM_BASE_URL: 'https://bedrock-runtime.ap-south-1.amazonaws.com/anthropic', LLM_MODEL: 'in.anthropic.claude-haiku-5-5', LLM_API_KEY: 'ABSKtest' };
+
+test('Claude Haiku on Bedrock: tools, results and corrections in the Messages format', async () => {
+  await app.close();
+  app = await start(HAIKU);
+  const block = (...content: object[]) => ({ json: { content, usage: { input_tokens: 10, output_tokens: 5 } } });
+  const text = (t: string) => block({ type: 'text', text: t });
+  const seen = model(
+    block({ type: 'text', text: 'Let me look.' }, { type: 'tool_use', id: 't1', name: 'suggest_pieces', input: { pieces: [{ id: 'p1', reason: 'The ceremony' }] } }, { type: 'tool_use', id: 't2', name: 'add_to_bag', input: { id: 'p2', size: 'M' } }),
+    text('It is ₹1.'), text('The Horizon Halter Dress is ₹48,500.'));
+  const r = await ask({ q: 'A wedding', history: [{ q: 'hi', reply: '' }] });
+  assert.equal(r.body.reply, 'The Horizon Halter Dress is ₹48,500.');
+  assert.equal(r.body.picks[0].id, 'p1');
+  assert.equal(r.body.actions[0].type, 'add');
+  assert.equal(seen[0].url.href, 'https://bedrock-runtime.ap-south-1.amazonaws.com/anthropic/v1/messages');
+  const b = seen[2].body;
+  assert.equal(b.temperature, undefined);
+  assert.match(b.system[0].text, /YAFFAH Stylist/);
+  assert.equal(b.tools[0].input_schema.type, 'object');
+  // roles alternate, both tool results sit together, and no text is empty
+  assert.deepEqual(b.messages.map((m: any) => m.role), ['user', 'assistant', 'user', 'assistant', 'user', 'assistant', 'user']);
+  assert.deepEqual(b.messages[4].content.map((c: any) => [c.type, c.tool_use_id]), [['tool_result', 't1'], ['tool_result', 't2']]);
+  assert.ok(b.messages.flatMap((m: any) => m.content).every((c: any) => c.type !== 'text' || c.text));
+});
+
+test('mixed up AI settings are explained at start', () => {
+  assert.throws(() => loadConfig({ LLM_API_KEY: 'ABSKsecret' }), (e: Error) => /OpenRouter address/.test(e.message) && !/ABSKsecret/.test(e.message));
+  assert.throws(() => loadConfig({ ...HAIKU, LLM_API_KEY: 'sk-or-x' }), /OpenRouter key/);
+  assert.throws(() => loadConfig({ ...HAIKU, LLM_BASE_URL: 'https://bedrock-mantle.ap-south-1.api.aws/v1' }), /ends in \/anthropic/);
+  assert.ok(loadConfig(HAIKU));
 });

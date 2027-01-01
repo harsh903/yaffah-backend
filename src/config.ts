@@ -23,6 +23,11 @@ const Env = z.object({
 }).superRefine((e, ctx) => {
   const need = (ok: unknown, path: string, message: string) => { if (!ok) ctx.addIssue({ code: 'custom', path: [path], message }); };
   if (e.NODE_ENV === 'production') need((e.BACKEND_KEY?.length ?? 0) >= 32, 'BACKEND_KEY', 'needs at least 32 characters in production');
+  // the three LLM_ settings belong together; catch the usual mix-ups before the first customer does
+  const router = e.LLM_BASE_URL.includes('openrouter.ai'), claude = /(^|\.)anthropic\.claude/.test(e.LLM_MODEL);
+  need(!(router && /^(ABSK|bedrock-api-key-)/.test(e.LLM_API_KEY ?? '')), 'LLM_BASE_URL', 'this is the OpenRouter address, but LLM_API_KEY is an Amazon Bedrock key. Copy all three LLM_ lines for Bedrock from .env.example');
+  need(!(!router && e.LLM_API_KEY?.startsWith('sk-or-')), 'LLM_API_KEY', 'this is an OpenRouter key, but LLM_BASE_URL is not OpenRouter');
+  need(claude === /\/anthropic\/?$/.test(e.LLM_BASE_URL), 'LLM_BASE_URL', 'Claude models on Bedrock need the address that ends in /anthropic, and other models need the other one. See .env.example');
   need(!e.SHOPIFY_STOREFRONT_TOKEN === !e.SHOPIFY_STORE, 'SHOPIFY_STORE', 'set SHOPIFY_STORE and SHOPIFY_STOREFRONT_TOKEN together');
   need(!e.SHOPIFY_CLIENT_ID === !e.SHOPIFY_CLIENT_SECRET, 'SHOPIFY_CLIENT_ID', 'set SHOPIFY_CLIENT_ID and SHOPIFY_CLIENT_SECRET together');
   need(!e.SHOPIFY_CLIENT_ID || e.SHOPIFY_STORE, 'SHOPIFY_STORE', 'needed for order tracking');

@@ -3,7 +3,7 @@
 The AI Stylist and Shopify, for the `yaffah-website` site. NestJS, Node 22.9+.
 
 ```
-browser -> yaffah-website (Next.js) -> this service -> AI model (OpenRouter now, Amazon Bedrock later)
+browser -> yaffah-website (Next.js) -> this service -> AI model (Claude Haiku or Qwen on Amazon Bedrock)
                                                    -> Shopify (products, stock, cart, orders)
 ```
 
@@ -12,7 +12,7 @@ The browser never talks to this service, so keys stay on the server.
 ## Start
 
 1. `npm install`, then copy `.env.example` to `.env`.
-2. Set `BACKEND_KEY` (`openssl rand -hex 32`) and `LLM_API_KEY` (your OpenRouter key).
+2. Set `BACKEND_KEY` (`openssl rand -hex 32`) and `LLM_API_KEY` (your Amazon Bedrock API key).
 3. `npm run dev`. The first lines say what is connected.
 4. In `yaffah-website`, copy `.env.example` to `.env.local`, set the same `BACKEND_KEY`, run `npm run dev`.
 
@@ -45,12 +45,15 @@ A product that does not fit is hidden, and the log says why. The site shows one 
 Changes reach the site in about two minutes. Stock is checked again at checkout.
 The Look Book and signature pieces find products by the ids in the website's `lib/catalogue.json` (`p1`, `a1`...).
 
-## Move to Amazon Bedrock
+## Choose the AI model
 
-Change `LLM_BASE_URL`, `LLM_MODEL` and `LLM_API_KEY` as shown in `.env.example`. First check in the AWS console that the model is
-available in the Mumbai region, set data retention to `none`, then run `npm run try:stylist` again.
+`.env.example` has three ready sets: Claude Haiku 5.5 on Bedrock, Qwen on Bedrock, and OpenRouter. Use one, and change all three
+`LLM_` lines together. The key for Bedrock is an **Amazon Bedrock API key**, not an AWS access key. Then run `npm run try:stylist`.
 
-**OpenRouter is for testing with made-up details only.** It is an outside company, so real customer chats should wait for Bedrock.
+The Haiku model id starts with `in.`, which keeps requests in AWS Mumbai and Hyderabad. An id that starts with `global.` can be
+answered in other countries. Before launch, check your Bedrock data retention setting.
+
+**OpenRouter is for testing with made-up details only.** It is an outside company.
 
 ## How the Stylist works
 
